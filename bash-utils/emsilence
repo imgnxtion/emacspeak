@@ -1,0 +1,6 @@
+#!/bin/sh
+# Silence emacspeak (speech, media)from outside 
+#Usage emsilence 
+
+pidof -q `which emacs` &&\
+ emacsclient -n -e "(emacspeak-silence)"  2>&1 > /dev/null

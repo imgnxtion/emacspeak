@@ -1,0 +1,35 @@
+*.elc
+announcements/auto
+*.pyc
+*.el~
+*.lib
+*.fasl
+*.fas
+*.o
+# ignore generated files:
+README
+etc/emacspeak.sh
+lisp/emacspeak-loaddefs.el
+lisp/TAGS
+info/TAGS
+js/node/node_modules/
+js/node/auto/
+.tern-port
+.amarks.el
+*.boop
+servers/linux-outloud/atcleci.so
+servers/native-espeak/tclespeak.so
+servers/software-dtk/tcldtk.so
+.build.log
+.cask/
+/etc/pickup-c/pickup
+/.ccls-cache/
+*.pdf
+**.pdf
+# ELPA-generated files
+/emacspeak-autoloads.el
+/emacspeak-pkg.el
+aster-math
+/servers/linux-outloud/alsaparams
+/servers/swiftmac
+sounds/pan-chimes

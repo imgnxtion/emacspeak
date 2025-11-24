@@ -1,0 +1,7 @@
+#!/bin/sh
+# Notify via  emacspeak from outside 
+#Usage emsnotify <text> 
+l="$@"
+pidof -q `which emacs` &&\
+    \
+emacsclient -n -e "(dtk-notify  \"$l\")"   2>&1 > /dev/null

@@ -1,0 +1,9 @@
+# Set up prompts for bash: -*- mode: sh -*-
+export PROMPT_COMMAND=prompt
+
+function prompt () {
+  case "$?" in
+    0) pactl play-sample item ;;
+    *)pactl play-sample warn-user ;;
+  esac
+}

@@ -1,0 +1,22 @@
+*.elc
+*.pyc
+*.el~
+*.o
+# ignore generated files:
+etc/emacspeak.sh
+README
+README.md
+lisp/emacspeak-cus-load.el
+lisp/emacspeak-finder-inf.el
+lisp/emacspeak-loaddefs.el
+lisp/TAGS
+info/TAGS
+js/node/node_modules
+js/node/auto
+.tern-port
+.amarks.el
+*.boop
+servers/linux-outloud/lib
+.build.log
+lisp/sudoku.el
+obsolete/
